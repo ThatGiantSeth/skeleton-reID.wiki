@@ -2,5 +2,5 @@ Welcome to the skeleton-reID wiki!
 
 Under construction
 
-> [!note}
+> [!note]
 > test
