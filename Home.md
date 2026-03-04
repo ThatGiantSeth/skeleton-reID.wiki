@@ -1,6 +1,8 @@
-Welcome to the skeleton-reID wiki!
+# Skeleton Reidentification with RGB-D Cameras
+ODU Vision Lab - Senior Design 2025-2026
 
-Under construction
+# [Getting Started](./getting-started)
 
-> [!note]
-> test
+This documentation is still under construction.
+
+**Last update: March 4th, 2026**
